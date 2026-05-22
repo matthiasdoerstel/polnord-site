@@ -1,0 +1,12 @@
+title: Polnord
+description: Independent iOS compass app pointing to the nearest Vinmonopolet
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+include:
+  - PRIVACY.md
+  - SUPPORT.md
+  - index.md
